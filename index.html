@@ -11,14 +11,12 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body data-morphism="liquid">
-  <!-- Ambient Reactive Aura Background -->
   <div class="ambient-stage" aria-hidden="true">
     <div class="aura aura-primary"></div>
     <div class="aura aura-secondary"></div>
   </div>
   <div class="grain-overlay" aria-hidden="true"></div>
-
-  <!-- Hidden SVG Liquid Glass Filter Reference -->
+  
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
       <filter id="lenso-liquid-refract" x="-10%" y="-10%" width="120%" height="120%">
@@ -33,8 +31,7 @@
       </filter>
     </defs>
   </svg>
-
-  <!-- Lenso Top NavigationBar -->
+  
   <header class="lenso-topbar">
     <button type="button" class="brand" id="brandHomeBtn" aria-label="07krish_x Home">
       <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
@@ -45,28 +42,22 @@
       </svg>
       <span>07krish_x</span>
     </button>
-
     <div class="topbar-actions">
-      <button type="button" class="lenso-chip-btn" id="morphismToggleBtn" title="Switch glass morphism style">
+      <button data-glass-button data-size="sm" type="button" class="lenso-chip-btn" id="morphismToggleBtn" title="Switch glass morphism style">
         <span class="mode-dot" aria-hidden="true"></span>
         <span id="morphismLabel">Liquid Glass</span>
       </button>
     </div>
   </header>
-
-  <!-- Toast Feedback -->
+  
   <div class="lenso-toast" id="toast" role="status" aria-live="polite"></div>
-
-  <!-- Main Content -->
+  
   <main>
-    <!-- VIEW 1: ART GALLERY -->
     <section class="view active" id="view-art" aria-label="Art gallery">
       <div class="gallery-header">
         <h1 class="gallery-title" id="galleryTitle">Where the Light Lands</h1>
       </div>
-
       <div class="carousel-stage" id="carouselStage">
-        <!-- Left 3D Preview -->
         <div class="side-slot side-slot-left" id="prevCard" role="button" tabindex="0" aria-label="Previous painting">
           <div class="side-frame">
             <img id="prevImg" src="assets/art-01.jpg" alt="Previous painting preview" />
@@ -81,8 +72,7 @@
             <div class="side-name" id="prevName">Blue Hour</div>
           </div>
         </div>
-
-        <!-- Center Active Painting -->
+        
         <div class="center-slot">
           <div class="hero-frame" id="heroFrame" role="button" tabindex="0" aria-label="Inspect active painting details">
             <img id="activeImg" src="assets/art-02.jpg" alt="Where the Light Lands" />
@@ -97,16 +87,15 @@
               <span>Inspect details</span>
             </div>
           </div>
-
-          <!-- Mobile Previous / Next Controls -->
+          
           <div class="mobile-carousel-controls">
-            <button type="button" class="mobile-arrow-btn" id="mobilePrevBtn">
+            <button data-glass-button data-size="md" type="button" class="mobile-arrow-btn" id="mobilePrevBtn">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M19 12H5M12 19l-7-7 7-7" />
               </svg>
               <span id="mobilePrevName">Blue Hour</span>
             </button>
-            <button type="button" class="mobile-arrow-btn" id="mobileNextBtn">
+            <button data-glass-button data-size="md" type="button" class="mobile-arrow-btn" id="mobileNextBtn">
               <span id="mobileNextName">Ember Field</span>
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M5 12h14M12 5l7 7-7 7" />
@@ -114,8 +103,7 @@
             </button>
           </div>
         </div>
-
-        <!-- Right 3D Preview -->
+        
         <div class="side-slot side-slot-right" id="nextCard" role="button" tabindex="0" aria-label="Next painting">
           <div class="side-frame">
             <img id="nextImg" src="assets/art-03.jpg" alt="Next painting preview" />
@@ -131,14 +119,12 @@
           </div>
         </div>
       </div>
-
-      <!-- Morphing Indicator Dots -->
+      
       <div class="pagination-dots" role="tablist" aria-label="Select painting">
         <button type="button" class="dot-btn" data-index="0" aria-label="Blue Hour"></button>
         <button type="button" class="dot-btn active" data-index="1" aria-label="Where the Light Lands"></button>
         <button type="button" class="dot-btn" data-index="2" aria-label="Ember Field"></button>
       </div>
-
       <div class="active-meta-strip" id="activeMetaStrip">
         <span><strong id="metaMedium">Oil on Belgian linen</strong></span>
         <span>•</span>
@@ -147,14 +133,12 @@
         <span id="metaYear">2025</span>
       </div>
     </section>
-
-    <!-- VIEW 2: ART MATERIALS (KIT) -->
+    
     <section class="view" id="view-kit" aria-label="Art materials">
       <div class="kit-layout">
         <div>
           <h1 class="kit-title">Art materials</h1>
           <p class="kit-subtitle">A closer look at the tools behind the paintings.</p>
-
           <div class="materials-list" id="materialsList">
             <div class="material-row" data-zoom="zoom-oil" role="button" tabindex="0" aria-expanded="false">
               <div class="mat-num">01</div>
@@ -174,7 +158,6 @@
                 <polyline points="9 18 15 12 9 6" />
               </svg>
             </div>
-
             <div class="material-row" data-zoom="zoom-linen" role="button" tabindex="0" aria-expanded="false">
               <div class="mat-num">02</div>
               <div>
@@ -192,7 +175,6 @@
                 <polyline points="9 18 15 12 9 6" />
               </svg>
             </div>
-
             <div class="material-row" data-zoom="zoom-brush" role="button" tabindex="0" aria-expanded="false">
               <div class="mat-num">03</div>
               <div>
@@ -212,7 +194,6 @@
             </div>
           </div>
         </div>
-
         <div class="kit-media">
           <div class="editorial-photo-card ratio-4-3">
             <img id="materialsImg" src="assets/art-04.jpg" alt="Artist worktable with wooden palette, oil paint tubes, linen cloth, and hog-bristle brushes" />
@@ -221,8 +202,7 @@
         </div>
       </div>
     </section>
-
-    <!-- VIEW 3: ABOUT THE PORTFOLIO -->
+    
     <section class="view" id="view-about" aria-label="About the portfolio">
       <div class="about-layout">
         <div class="kit-media">
@@ -231,7 +211,6 @@
           </div>
           <div class="media-caption">STUDIO NOTES &nbsp;/&nbsp; VOL. 01</div>
         </div>
-
         <div>
           <div class="about-eyebrow">ABOUT THE PORTFOLIO</div>
           <h1 class="about-heading">A place for<br />quiet looking.</h1>
@@ -241,9 +220,7 @@
           <p class="about-copy">
             The gallery pairs each painting with its medium and dimensions. The Kit section takes you behind the work to the materials used to make it.
           </p>
-
           <div class="about-rule"></div>
-
           <div class="about-stats">
             <div class="stat-item">
               <div class="stat-val">03 Works</div>
@@ -258,15 +235,14 @@
               <div class="stat-lbl">Studio Archive</div>
             </div>
           </div>
-
           <div class="about-actions">
-            <button type="button" class="lenso-btn primary" data-nav-target="art">
+            <button data-glass-button data-size="md" type="button" class="lenso-btn primary" data-nav-target="art">
               <span>Explore gallery</span>
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M5 12h14M12 5l7 7-7 7" />
               </svg>
             </button>
-            <button type="button" class="lenso-btn" data-nav-target="kit">
+            <button data-glass-button data-size="md" type="button" class="lenso-btn" data-nav-target="kit">
               <span>View materials</span>
             </button>
           </div>
@@ -274,13 +250,11 @@
       </div>
     </section>
   </main>
-
-  <!-- Lenso UI Liquid Glass Floating TabBar Navigation -->
+  
   <div class="lenso-dock-wrapper">
-    <nav class="lenso-tabbar" id="lensoTabbar" role="tablist" aria-label="Primary navigation">
+    <nav class="lenso-tabbar" id="lensoTabbar" data-glass-tabs data-size="lg" role="tablist" aria-label="Primary navigation">
       <div class="lenso-dock-sheen" id="dockSheen" aria-hidden="true"></div>
       <div class="lenso-tab-indicator" id="tabIndicator" aria-hidden="true"></div>
-
       <button type="button" class="lenso-tab active" role="tab" aria-selected="true" data-tab="art">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
           <rect x="3" y="3" width="18" height="18" rx="3" ry="3" />
@@ -289,14 +263,12 @@
         </svg>
         <span>Art</span>
       </button>
-
       <button type="button" class="lenso-tab" role="tab" aria-selected="false" data-tab="kit">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
           <path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z" />
         </svg>
         <span>Kit</span>
       </button>
-
       <button type="button" class="lenso-tab" role="tab" aria-selected="false" data-tab="about">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
           <circle cx="12" cy="12" r="9.5" />
@@ -307,8 +279,7 @@
       </button>
     </nav>
   </div>
-
-  <!-- Artwork Detail Liquid Glass Modal -->
+  
   <div class="modal-backdrop" id="artworkModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-card">
       <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close details">
@@ -317,11 +288,9 @@
           <line x1="6" y1="6" x2="18" y2="18" />
         </svg>
       </button>
-
       <div class="modal-img-wrap">
         <img id="modalImg" src="assets/art-02.jpg" alt="Selected artwork" />
       </div>
-
       <div class="modal-grid">
         <div>
           <div class="modal-index" id="modalIndex">WORK 02 / 03</div>
@@ -329,8 +298,7 @@
           <p class="modal-note" id="modalNote"></p>
           <div class="palette-row" id="modalPalette" aria-label="Color palette swatches"></div>
         </div>
-
-        <div class="modal-specs glass-card">
+        <div class="modal-specs" data-glass-card data-material="clear">
           <div class="spec-row">
             <span>Medium</span>
             <span id="modalMedium">Oil on Belgian linen</span>
@@ -351,7 +319,6 @@
       </div>
     </div>
   </div>
-
   <script src="js/glass/glass-button.js"></script>
   <script src="js/glass/glass-card.js"></script>
   <script src="js/glass/glass-tabs.js"></script>
